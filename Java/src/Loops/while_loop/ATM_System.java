@@ -17,6 +17,10 @@ public class ATM_System {
     static void main() {
 
         Scanner sc = new Scanner(System.in);
+        int a = 10;
+        mass(a);
+
+        System.err.println("aa"+a);
 
         int choice;
 
@@ -50,6 +54,14 @@ public class ATM_System {
             while (choice != 3) ;
                 sc.close();
             }
+
+          public static  void mass(int a){
+
+                a = 20;
+
+
+            }
         }
+
 
 
