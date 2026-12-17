@@ -14,7 +14,7 @@ public class HighestSalary {
 
         double[] salary= new double[5];
 
-        double highestSalary=0;
+        double highestSalary=salary[0];
 
         System.out.println("Enter the 5 employee salary : ");
 
