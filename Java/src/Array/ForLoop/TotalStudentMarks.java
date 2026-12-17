@@ -2,7 +2,7 @@
 11. Total Student Marks
 - Store 5 subject marks in an array.
 - Calculate the total marks using a for loop.
-- Print the total.
+- Print the total and average..
  */
 package Array.ForLoop;
 
@@ -15,6 +15,7 @@ public class TotalStudentMarks {
         Scanner sc = new Scanner(System.in);
 
         int total=0;
+        int average;
 
         int[] marks=new int[5];
 
@@ -27,6 +28,7 @@ public class TotalStudentMarks {
         }
 
         System.out.println("total = "+total);
+        System.out.println("average = "+total/5);
 
     }
 }
