@@ -1,5 +1,6 @@
 package exception;
 
+import java.io.FileNotFoundException;
 import java.io.FileReader;
 import java.io.IOException;
 
@@ -19,11 +20,11 @@ public class FileReading {
             fr.close();
 
         }
+        catch (FileNotFoundException fe) {
+            System.out.println("File not found!");
+        }
         catch (IOException ie) {
-
-            System.out.println("Unable to read the file.");
-
-            System.out.println("Error Message: " + ie.getMessage());
+            System.out.println("Unable to read the file!");
         }
     }
 }
