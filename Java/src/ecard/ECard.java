@@ -8,6 +8,9 @@ public class ECard {
     private String cardType;
     private String message;
     private double price;
+
+
+
     private boolean sent;
 
     ECard(int cardId, String senderName, String cardType, String receiverName, String message, double price, boolean sent) {
@@ -50,6 +53,34 @@ public class ECard {
 
     public boolean isSent() {
         return sent;
+    }
+
+    public void setCardId(int cardId) {
+        this.cardId = cardId;
+    }
+
+    public void setSenderName(String senderName) {
+        this.senderName = senderName;
+    }
+
+    public void setReceiverName(String receiverName) {
+        this.receiverName = receiverName;
+    }
+
+    public void setCardType(String cardType) {
+        this.cardType = cardType;
+    }
+
+    public void setMessage(String message) {
+        this.message = message;
+    }
+
+    public void setPrice(double price) {
+        this.price = price;
+    }
+
+    public void setSent(boolean sent) {
+        this.sent = sent;
     }
 
     public  void CardDetails() {
