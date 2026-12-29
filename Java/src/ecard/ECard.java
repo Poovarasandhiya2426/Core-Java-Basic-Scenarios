@@ -1,3 +1,4 @@
+
 package ecard;
 
 public class ECard {
@@ -8,28 +9,22 @@ public class ECard {
     private String cardType;
     private String message;
     private double price;
-
-
-
     private boolean sent;
 
-    ECard(int cardId, String senderName, String cardType, String receiverName, String message, double price, boolean sent) {
+    // Parameterized Constructor
+    public ECard(int cardId, String senderName, String receiverName,
+                 String cardType, String message, double price, boolean sent) {
 
-        this.cardId=cardId;
-        this.senderName=senderName;
-        this.cardType=cardType;
-        this.receiverName=receiverName;
-        this.message=message;
-        this.price=price;
-        this.sent=sent;
-
-
+        this.cardId = cardId;
+        this.senderName = senderName;
+        this.receiverName = receiverName;
+        this.cardType = cardType;
+        this.message = message;
+        this.price = price;
+        this.sent = sent;
     }
 
-
-    public String getMessage() {
-        return message;
-    }
+    // Getters
 
     public int getCardId() {
         return cardId;
@@ -47,6 +42,10 @@ public class ECard {
         return cardType;
     }
 
+    public String getMessage() {
+        return message;
+    }
+
     public double getPrice() {
         return price;
     }
@@ -54,6 +53,8 @@ public class ECard {
     public boolean isSent() {
         return sent;
     }
+
+    // Setters
 
     public void setCardId(int cardId) {
         this.cardId = cardId;
@@ -83,7 +84,9 @@ public class ECard {
         this.sent = sent;
     }
 
-    public  void CardDetails() {
+    // Display Card Details
+
+    public void displayCardDetails() {
 
         System.out.println("========== E-CARD DETAILS ==========");
         System.out.println("Card ID       : " + cardId);
@@ -95,9 +98,4 @@ public class ECard {
         System.out.println("Sent Status   : " + sent);
         System.out.println("====================================");
     }
-
-
-
-
-
 }
