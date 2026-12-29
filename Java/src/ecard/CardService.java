@@ -1,44 +1,43 @@
+
 package ecard;
 
 public class CardService {
 
-    //Creating cards.
+    // Creating cards
     public ECard createCard(int cardId, String senderName,
                             String cardType, String receiverName,
                             String message, double price, boolean sent) {
 
-
-        return new ECard(cardId,
+        return new ECard(
+                cardId,
                 senderName,
                 receiverName,
                 cardType,
                 message,
                 price,
-                false);
-
-
+                false
+        );
     }
 
-    //Displaying card information.
-
+    // Displaying card information
     public void displayCardInfo(ECard card) {
 
-        card.CardDetails();
+        card.displayCardDetails();
     }
 
-    //Sending cards
-
+    // Sending cards
     public void sendCards(ECard send) {
+
         send.setSent(true);
-        System.out.println("Ecard send information successfully");
+
+        System.out.println("E-Card sent successfully!");
     }
 
-    //Calculating prices
-    public double CalculatePrice(ECard price) {
+    // Calculating prices
+    public double calculatePrice(ECard card) {
 
-        double finalPrice = price.getPrice();
+        double finalPrice = card.getPrice();
 
         return finalPrice;
-
     }
 }
