@@ -1,6 +1,6 @@
 package ecard;
 
-public class InvalidCardException extends RuntimeException {
+public class InvalidCardException extends Exception {
     public InvalidCardException(String message) {
         super(message);
     }

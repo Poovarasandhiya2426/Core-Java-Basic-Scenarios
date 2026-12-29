@@ -5,7 +5,7 @@ public class CardValidator {
 
     //Checking sender name.
 
-    public void checkSenderName(String senderName) {
+    public void checkSenderName(String senderName) throws InvalidCardException {
 
         if (senderName == null || senderName.trim().isEmpty()) {
             throw new InvalidCardException("Sender Name cant be empty");
@@ -14,7 +14,7 @@ public class CardValidator {
 
     //Checking receiver name.
 
-    public void checkReceiverName(String receiverName) {
+    public void checkReceiverName(String receiverName) throws InvalidCardException  {
         if (receiverName == null || receiverName.trim().isEmpty()) {
             throw new InvalidCardException("Receiver Name cant be empty");
         }
@@ -22,14 +22,14 @@ public class CardValidator {
 
     //Checking message.
 
-    public void checkMessage(String msg) {
-        if (msg == null || msg.isEmpty()) {
+    public void checkMessage(String msg) throws InvalidCardException  {
+        if (msg == null || msg.trim().isEmpty()) {
             throw new InvalidCardException("Message Name cant be empty");
         }
     }
 
     //Validating card type.
-    public void checkCardType(String cardType) {
+    public void checkCardType(String cardType) throws InvalidCardException  {
 
         if (cardType == null || cardType.trim().isEmpty()) {
             throw new InvalidCardException("Card type cannot be empty");
@@ -48,12 +48,14 @@ public class CardValidator {
     // Checking all card details
 
     public void checkCardDetails(String senderName, String receiverName,
-                                 String msg, String cardType) {
+                                 String msg, String cardType)
+            throws InvalidCardException {
 
         checkSenderName(senderName);
         checkReceiverName(receiverName);
         checkMessage(msg);
         checkCardType(cardType);
+    }
 
 
 
@@ -61,7 +63,3 @@ public class CardValidator {
     }
 
 
-
-
-
-}
