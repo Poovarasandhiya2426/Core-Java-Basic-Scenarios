@@ -22,6 +22,14 @@ public class HashMap_Example {
 
         System.out.println(names.get(1));
 
+        //for each
+
+        names.forEach((x,y)-> {
+
+            System.out.println(x + " "+ y);
+        });
+
+
 
     }
 }
