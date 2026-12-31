@@ -1,12 +1,13 @@
 package List;
 
 import java.util.HashMap;
+import java.util.Map;
 
 public class HashMap_Example {
 
     static void main() {
 
-        HashMap<Integer, String> names= new HashMap<>();
+        Map<Integer, String> names= new HashMap<>();
 
         names.put(01,"Poovu");
         names.put(02,"Suriya");
@@ -40,6 +41,14 @@ public class HashMap_Example {
         names.keySet().forEach(y-> {
             System.out.println(y + " "+names.get(y));
         });
+
+        //entrySet()
+
+        names.entrySet().forEach(x-> {
+
+            System.out.println(x.getKey() +" "+x.getValue());
+        });
+
 
 
 
