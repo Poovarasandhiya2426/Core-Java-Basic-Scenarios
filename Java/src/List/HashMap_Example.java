@@ -35,6 +35,12 @@ public class HashMap_Example {
         System.out.println(y);
         });
 
+        //keySet()
+
+        names.keySet().forEach(y-> {
+            System.out.println(y + " "+names.get(y));
+        });
+
 
 
 
