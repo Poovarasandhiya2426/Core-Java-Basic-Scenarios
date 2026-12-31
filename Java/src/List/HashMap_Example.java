@@ -20,6 +20,8 @@ public class HashMap_Example {
         names.put(02,"Dhiya");
         System.out.println(names);
 
+        System.out.println(names.get(1));
+
 
     }
 }
