@@ -10,7 +10,16 @@ public class HashMap_Example {
 
         names.put(01,"Poovu");
         names.put(02,"Suriya");
+        names.put(03,"Nishanth");
 
         System.out.println(names);
+
+        names.remove(03);
+        System.out.println(names);
+
+        names.put(02,"Dhiya");
+        System.out.println(names);
+
+
     }
 }
