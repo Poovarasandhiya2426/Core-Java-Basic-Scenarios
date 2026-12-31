@@ -29,6 +29,13 @@ public class HashMap_Example {
             System.out.println(x + " "+ y);
         });
 
+        //values
+
+        names.values().forEach(y-> {
+        System.out.println(y);
+        });
+
+
 
 
     }
