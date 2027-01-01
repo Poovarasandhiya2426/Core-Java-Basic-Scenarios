@@ -18,5 +18,9 @@ public class Optional_All_Methods {
         // 4. isEmpty()
         System.out.println("isEmpty(): " + name.isEmpty());
 
+        // 5. empty()
+        Optional<String> emptyName = Optional.empty();
+        System.out.println("empty(): " + emptyName);
+
     }
 }
