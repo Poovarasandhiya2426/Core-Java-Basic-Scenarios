@@ -15,5 +15,8 @@ public class Optional_All_Methods {
         // 3. isPresent()
         System.out.println("isPresent(): " + name.isPresent());
 
+        // 4. isEmpty()
+        System.out.println("isEmpty(): " + name.isEmpty());
+
     }
 }
