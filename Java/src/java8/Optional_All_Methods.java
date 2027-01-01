@@ -22,5 +22,10 @@ public class Optional_All_Methods {
         Optional<String> emptyName = Optional.empty();
         System.out.println("empty(): " + emptyName);
 
+        // 6. ofNullable()
+        String employeeName=null;
+        Optional<String> nullableName=Optional.ofNullable(employeeName);
+        System.out.println("ofNullable(): " + nullableName);
+
     }
 }
