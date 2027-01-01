@@ -27,5 +27,8 @@ public class Optional_All_Methods {
         Optional<String> nullableName=Optional.ofNullable(employeeName);
         System.out.println("ofNullable(): " + nullableName);
 
+        // 7. orElse()
+        System.out.println("orElse(): " + nullableName.orElse("Default value"));
+
     }
 }
