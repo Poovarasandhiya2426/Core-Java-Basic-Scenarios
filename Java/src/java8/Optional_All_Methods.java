@@ -30,5 +30,14 @@ public class Optional_All_Methods {
         // 7. orElse()
         System.out.println("orElse(): " + nullableName.orElse("Default value"));
 
+        // 8. orElseThrow()
+
+        try {
+            System.out.println(nullableName.orElseThrow(()->
+                    new RuntimeException("Enployee not found")));
+        }
+        catch (RuntimeException e) {
+            System.out.println("orElseThrow(): "+ e.getMessage());
+        }
     }
 }
