@@ -113,6 +113,13 @@ public class StreamAPI_All_Methods {
                 .findFirst().get();
         System.out.println("findFirst(): " + findFirst);
 
+        // 17. findAny() - Find any element
+        Integer findAny= number.stream()
+                .findAny().get();
+        System.out.println("findAny(): " + findAny);
+
+
+
 
 
 
