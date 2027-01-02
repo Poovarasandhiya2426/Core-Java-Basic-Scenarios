@@ -82,5 +82,12 @@ public class StreamAPI_All_Methods {
                 .forEach(x->{
                     System.out.print(x+ " ");
                 });
+
+        // 12. reduce() - Calculate sum
+
+        Integer sum= number.stream()
+                .reduce(0, (y, z) -> y + z);
+        System.out.println("reduce(): " + sum);
+
     }
 }
