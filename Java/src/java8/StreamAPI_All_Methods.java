@@ -69,6 +69,12 @@ public class StreamAPI_All_Methods {
                 .min(Integer::compareTo).get();
         System.out.println("min()(): " + min);
 
+        // 10. max() - Find maximum number
+
+        Integer max= number.stream()
+                .max(Integer::compareTo).get();
+        System.out.println("max(): " + max);
+
 
     }
 }
