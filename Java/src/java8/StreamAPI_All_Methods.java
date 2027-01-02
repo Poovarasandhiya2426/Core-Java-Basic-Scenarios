@@ -51,5 +51,11 @@ public class StreamAPI_All_Methods {
         System.out.println("limit(): " + f);
 
 
+        // 7. skip() - Skip first 2 elements
+        List<Integer> g= number.stream()
+                .skip(2).toList();
+        System.out.println("skip(): " + g);
+
+
     }
 }
