@@ -63,6 +63,12 @@ public class StreamAPI_All_Methods {
 
         System.out.println("count(): " + i);
 
+        // 9. min() - Find minimum number
+
+        Integer min= number.stream()
+                .min(Integer::compareTo).get();
+        System.out.println("min()(): " + min);
+
 
     }
 }
