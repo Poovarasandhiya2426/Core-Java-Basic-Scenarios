@@ -95,6 +95,13 @@ public class StreamAPI_All_Methods {
                 .anyMatch(x->x>40);
         System.out.println("anyMatch(): " + anyMatch);
 
+        // 14. allMatch() - All numbers greater than 15
+
+        boolean allMatch= number.stream()
+                .allMatch(x->x>15);
+        System.out.println("allMatch(): " + allMatch);
+
+
 
 
     }
