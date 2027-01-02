@@ -125,6 +125,19 @@ public class StreamAPI_All_Methods {
         System.out.println("toArray(): " + Arrays.toString(array));
 
 
+        // 19. peek() - Inspect elements during processing
+        List<Integer> peek= number.stream()
+                .peek(x->
+                    System.out.println("Processing Elements(Peek method "+ x)).toList();
+
+        System.out.println("peek(): " + peek);
+
+
+
+
+
+
+
 
 
 
