@@ -107,6 +107,12 @@ public class StreamAPI_All_Methods {
                 .noneMatch(x->x<0);
         System.out.println("noneMatch(): " + noneMatch);
 
+        // 16. findFirst() - Find first element
+
+        Integer findFirst= number.stream()
+                .findFirst().get();
+        System.out.println("findFirst(): " + findFirst);
+
 
 
 
