@@ -155,6 +155,12 @@ public class StreamAPI_All_Methods {
         System.out.println("collect(): " + collect);
 
 
+        // 23. mapToInt() - Convert to IntStream and calculate sum
+
+        int total=number.stream()
+                .mapToInt(Integer::intValue).sum();
+        System.out.println("mapToInt().sum(): " + total);
+
 
 
 
