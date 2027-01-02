@@ -25,6 +25,13 @@ public class StreamAPI_All_Methods {
                 .toList();
         System.out.println("map(): " + b);
 
+        // 3. distinct() - Remove duplicate numbers
+        List<Integer> c= number.stream()
+                .distinct()
+                .toList();
+
+        System.out.println("distinct(): " + c);
+
 
     }
 }
