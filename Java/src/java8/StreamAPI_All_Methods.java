@@ -32,6 +32,11 @@ public class StreamAPI_All_Methods {
 
         System.out.println("distinct(): " + c);
 
+        // 4. sorted() - Ascending order
+        List<Integer> d= number.stream()
+                .sorted().toList();
+        System.out.println("sorted(): " + d);
+
 
     }
 }
