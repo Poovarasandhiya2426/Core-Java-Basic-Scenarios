@@ -1,6 +1,7 @@
 package java8;
 
 import java.util.Arrays;
+import java.util.Comparator;
 import java.util.List;
 import java.util.stream.Collectors;
 
@@ -36,6 +37,12 @@ public class StreamAPI_All_Methods {
         List<Integer> d= number.stream()
                 .sorted().toList();
         System.out.println("sorted(): " + d);
+
+        // 5. sorted(Comparator.reverseOrder()) - Descending order
+
+        List<Integer> e= number.stream()
+                .sorted(Comparator.reverseOrder()).toList();
+        System.out.println("Descending: " + e);
 
 
     }
