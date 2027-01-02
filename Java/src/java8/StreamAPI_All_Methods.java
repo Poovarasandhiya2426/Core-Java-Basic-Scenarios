@@ -56,6 +56,13 @@ public class StreamAPI_All_Methods {
                 .skip(2).toList();
         System.out.println("skip(): " + g);
 
+        // 8. count() - Count total elements
+
+        long i= number.stream()
+                .count();
+
+        System.out.println("count(): " + i);
+
 
     }
 }
