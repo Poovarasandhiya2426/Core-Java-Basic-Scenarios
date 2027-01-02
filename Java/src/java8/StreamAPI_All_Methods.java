@@ -75,6 +75,12 @@ public class StreamAPI_All_Methods {
                 .max(Integer::compareTo).get();
         System.out.println("max(): " + max);
 
+        // 11. forEach() - Print each element
+        System.out.print("forEach(): ");
 
+        number.stream()
+                .forEach(x->{
+                    System.out.print(x+ " ");
+                });
     }
 }
