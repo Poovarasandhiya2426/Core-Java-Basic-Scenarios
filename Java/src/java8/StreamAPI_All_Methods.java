@@ -89,5 +89,13 @@ public class StreamAPI_All_Methods {
                 .reduce(0, (y, z) -> y + z);
         System.out.println("reduce(): " + sum);
 
+        // 13. anyMatch() - Any number greater than 40?
+
+        boolean anyMatch= number.stream()
+                .anyMatch(x->x>40);
+        System.out.println("anyMatch(): " + anyMatch);
+
+
+
     }
 }
