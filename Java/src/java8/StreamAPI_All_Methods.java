@@ -144,6 +144,10 @@ public class StreamAPI_All_Methods {
                 toList();
         System.out.println("flatMap(): " + flatMap);
 
+        // 21. stream() - Convert collection into Stream
+
+        number.stream().forEach(x->System.out.println(x));
+
 
 
 
