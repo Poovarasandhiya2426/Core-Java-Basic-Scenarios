@@ -44,6 +44,12 @@ public class StreamAPI_All_Methods {
                 .sorted(Comparator.reverseOrder()).toList();
         System.out.println("Descending: " + e);
 
+        // 6. limit() - Get first 3 elements
+
+        List<Integer> f= number.stream()
+                .limit(3).toList();
+        System.out.println("limit(): " + f);
+
 
     }
 }
