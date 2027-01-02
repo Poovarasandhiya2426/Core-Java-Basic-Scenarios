@@ -3,6 +3,7 @@ package java8;
 import java.util.Arrays;
 import java.util.Comparator;
 import java.util.List;
+import java.util.Set;
 import java.util.stream.Collectors;
 
 public class StreamAPI_All_Methods {
@@ -147,6 +148,11 @@ public class StreamAPI_All_Methods {
         // 21. stream() - Convert collection into Stream
 
         number.stream().forEach(x->System.out.println(x));
+
+        // 22. collect() - Collect elements into Set
+
+        Set<Integer> collect= number.stream().collect(Collectors.toSet());
+        System.out.println("collect(): " + collect);
 
 
 
