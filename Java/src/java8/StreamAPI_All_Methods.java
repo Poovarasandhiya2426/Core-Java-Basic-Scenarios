@@ -118,6 +118,12 @@ public class StreamAPI_All_Methods {
                 .findAny().get();
         System.out.println("findAny(): " + findAny);
 
+        // 18. toArray() - Convert List into Array
+
+        Object[] array=number.stream()
+                .toArray();
+        System.out.println("toArray(): " + Arrays.toString(array));
+
 
 
 
