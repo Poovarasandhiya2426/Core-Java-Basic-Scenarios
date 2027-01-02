@@ -101,6 +101,12 @@ public class StreamAPI_All_Methods {
                 .allMatch(x->x>15);
         System.out.println("allMatch(): " + allMatch);
 
+        // 15. noneMatch() - No negative numbers?
+
+        boolean noneMatch= number.stream()
+                .noneMatch(x->x<0);
+        System.out.println("noneMatch(): " + noneMatch);
+
 
 
 
