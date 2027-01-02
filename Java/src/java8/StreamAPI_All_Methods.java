@@ -2,6 +2,7 @@ package java8;
 
 import java.util.Arrays;
 import java.util.List;
+import java.util.stream.Collectors;
 
 public class StreamAPI_All_Methods {
 
@@ -13,10 +14,16 @@ public class StreamAPI_All_Methods {
 
         List<Integer> a= number.stream()
                 .filter(x->x>20)
-                .toList();
+                        .toList();
 
         System.out.println("filter(): " + a);
 
+        // 2. map() - Multiply each number by 2
+
+        List<Integer> b= number.stream()
+                .map(x->x*2)
+                .toList();
+        System.out.println("map(): " + b);
 
 
     }
