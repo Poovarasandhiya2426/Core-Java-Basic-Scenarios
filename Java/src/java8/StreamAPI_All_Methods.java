@@ -132,7 +132,17 @@ public class StreamAPI_All_Methods {
 
         System.out.println("peek(): " + peek);
 
+        // 20. flatMap() - Flatten nested Lists
 
+        List<List<Integer>> nestedList=Arrays.asList(
+                Arrays.asList(1, 2),
+                Arrays.asList(3, 4),
+                Arrays.asList(5, 6) );
+
+        List<Integer> flatMap= nestedList.stream()
+                .flatMap(x->x.stream()).
+                toList();
+        System.out.println("flatMap(): " + flatMap);
 
 
 
